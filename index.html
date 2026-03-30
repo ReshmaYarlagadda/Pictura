@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Neo Post Gallery</title>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;800&display=swap" rel="stylesheet" />
+   <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="head">
+        <div class="main1">
+            <h1>Pictura</h1>
+        </div>
+        <div class="nav1">
+            <ul>
+                <li class="hr">Services</li>
+                <li class="hr">About</li>
+                <li class="hr">Learn</li>
+                <li class="hr">Technology</li>
+            </ul>
+        </div>
+        <div class="nav">
+            <button class="h2" >Sign in</button>
+            <button class="h1" style="color:white">Sign up</button>
+        </div>      
+  </div>
+  <div class="sidebar">
+    <div class="top">
+        <div class="logo">
+            <i class="bx bxl-codepen"></i>
+            <span>Pictura</span>
+        </div>
+        <i class="bx bx-menu" id="btn"></i>
+    </div>
+    <div class="user">
+        <img src="chinni.jpg" alt="img" class="user-img">
+        <div>
+            <p class="bold">Reshma Y.</p>
+            <p>Creator</p>
+        </div>
+    </div>
+    <ul>
+      <li>
+        <a href="#">
+          <i class="bx bxs-dashboard"></i>
+          <span class="nav-item">Home</span>
+        </a>
+        <span class="tooltip">Home</span>
+      </li>
+      <li>
+        <a href="#">
+          <i class="bx bx-upload"></i>
+          <span class="nav-item">Upload Post</span>
+        </a>
+        <span class="tooltip">Upload</span>
+      </li>
+
+      <li>
+        <a href="#">
+          <i class="bx bx-image"></i>
+          
+          <span class="nav-item">Gallery</span>
+        </a>
+        <span class="tooltip">Gallery</span>
+      </li>
+       <li>
+        <a href="index.html">
+          <i class="bx bx-slider-alt"></i>
+          <span class="nav-item">Preview</span>
+        </a>
+        <span class="tooltip">Preview</span>
+      </li>
+      <li>
+        <a href="#">
+          <i class="bx bx-user"></i>
+          <span class="nav-item">My Profile</span>
+        </a>
+        <span class="tooltip">Profile</span>
+      </li>
+      <li>
+        <a href="#">
+          <i class="bx bx-cog"></i>
+          <span class="nav-item">Settings</span>
+        </a>
+        <span class="tooltip">Settings</span>
+      </li>
+      <li>
+        <a href="#">
+          <i class="bx bx-log-out"></i>
+            <span class="nav-item">Logout</span>
+        </a>
+        <span class="tooltip">Logout</span>
+      </li> 
+    </ul>
+  </div>
+  <div class="main-section">
+      <h1>Grow Smarter with Pictura</h1>
+      <span>Your source for sharp business insights, trends, and strategies.</span>
+  </div>     
+  <section class="upload-section">
+    <div class="upload-text-content">
+      <h1>Upload & Shine with Pictura</h1>
+      <p>Showcase your creativity by uploading custom posts with beautiful visuals and engaging content. Click below to start your journey in storytelling, branding, or blogging.</p>
+      <a href="upload.html" class="upload-btn">⬆️ Upload Now
+      </a>
+    </div>
+
+    <div class="upload-preview">
+      <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=800&q=80" alt="Creative Preview">
+    </div>
+  </section>
+</div>
+<h2 id="uploadedHeading" style="text-align:center; margin-top: 100px; display:none;color: rgb(27, 9, 65); font-size: 40px;">Uploaded Image</h2> 
+  <div id="post-container"></div>
+  <div class="main-img">
+  <div class="sub-img1">
+    <img  src="img1.jpg"alt="img">
+    <!-- <img class="hover-img1" src="img2.jpg"  alt="hover img"> -->
+  </div>
+    <div class="sub-img2">
+      <img src="img2.jpg"alt="img">
+      <!-- <img class="hover-img2" src="img3.jpg"  alt="hover img"> -->
+    </div>
+     <div class="sub-img3">
+      <img src="img3.jpg"alt="img">
+      <!-- <img class="hover-img3" src="img1.jpg"  alt="hover img"> -->
+    </div>  
+</div>
+<div class="container">
+    <h2 class="heading">Need Help?</h2>
+
+    <details>
+      <summary>How can I upload content to the platform?</summary>
+      <div class="faq-content">
+        <p>Click on the "Upload" button in the menu. Fill in the title, add your image and content, and hit submit. It will be saved to your browser's localStorage.</p>
+      </div>
+    </details>
+
+    <details>
+      <summary>Where can I view my uploaded posts?</summary>
+      <div class="faq-content">
+        <p>All your uploaded content is displayed on the homepage in a dynamic slider once you've submitted your entries.</p>
+      </div>
+    </details>
+
+    <details>
+      <summary>Can I edit or delete the uploaded content?</summary>
+      <div class="faq-content">
+        <p>Currently, you can only view your uploads. To delete or edit, you’ll need to clear the localStorage or refresh the site logic to allow editing in a future update.</p>
+      </div>
+    </details>
+
+    <details>
+      <summary>Why are default slides not showing?</summary>
+      <div class="faq-content">
+        <p>To keep your content personalized, the website is designed to hide default content and only show what you've uploaded.</p>
+      </div>
+    </details>
+
+    <details>
+      <summary>Is internet required to view uploaded content?</summary>
+      <div class="faq-content">
+        <p>No. All uploads are stored locally in your browser, so you can view them even without an internet connection.</p>
+      </div>
+    </details>
+
+  </div>
+
+ <div class="footer">
+    <div class="sub-footer">
+      <h1>Pictura</h1>
+      <p style="padding-top: 20px;">Lumenlogs is a platform built to inspire<br> and inform through creative blogging,<br>
+         powerful  storytelling , and premium<br> visual content.Whether you're a reader,<br> a creator, or a brand — we’ve got something for you.</p>
+    </div>
+    <div  class="sub-footer">
+      <h3 style="padding-bottom: 20px;padding-top: 30px;">For Business Exploration</h3>
+      <div>
+        <ul style="list-style: none;">
+          <li>Agencies Categories</li>
+          <li>Agencies Ranking Methodology</li>
+          <li>Trends Articles</li>
+          <li>FAQs</li>
+          <li>Agencies in the USA</li>
+        </ul>
+      </div>
+    </div>
+    <div class="sub-footer">
+      <h3>Get FREE Marketing Resources</h3>
+      <div  style="padding-top:20px;">
+           <input type="text" placeholder="Email" style="padding:10px;width: 300px;border-radius: 10px;"><br>
+           <div class="sub-btn" style="padding-top: 20px;">
+              <button style="width: 300px;">Sign Me Up</button>
+           </div>
+           <div class="sub-btn1" style="padding-top: 20px;">
+              <button style="width: 300px;">lumenlogs@gmail.com</button>
+           </div>
+      </div>
+    </div>
+</div>
+<div class="share">
+   
+    <button onclick="sharePage('whatsapp')"><img src="whatsapp.png" alt=""></button>
+    <button onclick="sharePage('insta')"><img src="insta.png" alt=""></button>
+   <button onclick="sharePage('fb')"><img src="fb.png" alt=""></button>
+    <button onclick="sharePage('twitter')"><img src="twitter.png" alt=""></button>
+    <button onclick="sharePage('linkedin')"><img src="linkedin.png" alt=""></button>
+</div>
+ <script src="script.js"></script>
+
+</body>
+</html> 

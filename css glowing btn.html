@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        html,body{
+            height: 100%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-color: #161616;
+            margin: 0;
+            padding: 0;
+            transform: scale(1.5);
+        }
+        .btn {
+		 padding: 15px 40px;
+      border: none;
+      outline: none;
+      color:#fff;
+      cursor: pointer;
+      position: relative;
+      z-index: 1;
+      border-radius: 12px;
+       font-size: 18px;
+      font-weight: bold;
+    }
+    .btn::after{
+      content:"";
+      z-index: -1;
+      position: absolute;
+      background-color: #111;
+      left: 0;
+      top: 0;
+      right: 0;
+      bottom: 0;
+      border-radius: 12px;
+    }
+    .btn::before {
+      content: "";
+      position: absolute;
+      top: -2px;
+      left: -2px;
+      right: -2px;
+      bottom: -2px;
+      background: linear-gradient(45deg, #ff0000, #ff7300, #fffb00, #48ff00, #00ffd5, #002bff, #ff00c8, #ff0000);
+      background-size: 400%;
+      z-index: -1;
+      filter: blur(6px);
+      border-radius: 14px;
+      animation: glowing 20s linear infinite;
+    }
+    @keyframes glowing{
+      0% {background-position: 0 0;}
+      50% {background-position: 400% 0;}
+      100% {background-position: 0 0;}
+    }
+    </style>
+</head>
+<body>
+    <button class="btn">Hover Me!</button>
+</body>
+</html>
